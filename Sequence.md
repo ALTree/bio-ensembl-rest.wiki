@@ -1,5 +1,3 @@
-## Sequence
-
 ### Sequence.sequence_id 
 
 Query for multiple types of Sequence by its Ensembl stable identifier.
