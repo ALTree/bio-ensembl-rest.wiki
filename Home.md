@@ -1,7 +1,7 @@
-## Bio Ensembl Rest
+
 A Ruby library for the RESTful Ensembl API.
 
-## Modules list
+### Modules list
 
  * Comparative Genomics
  * Cross Reference
