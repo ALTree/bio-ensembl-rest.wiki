@@ -10,5 +10,5 @@ A Ruby library for the RESTful Ensembl API.
  * Lookup
  * Mapping
  * Ontologies and Taxonomy
- * Sequences
+ * [Sequence](https://github.com/ALTree/bio-ensembl-rest/wiki/Sequence)
  * Variation
