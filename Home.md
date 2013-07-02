@@ -1,6 +1,6 @@
 A Ruby library for the RESTful Ensembl API.
 
-### Usage
+## Usage
 
 Each of the endpoint groups listed in the Ensembl REST [documentation](http://beta.rest.ensembl.org/) has its own ruby module with the same name (except for Ontologies and Taxonomy, wich is split in two modules).
 
@@ -16,7 +16,27 @@ puts Sequence.sequence_region 'Homo sapiens', 'X:1000000..1000025:1'
 # GAAACAGCTACTTGGAAGGCTGAAGC
 ```
 
-### Modules list
+### Supported return type
+
+The return type of the query can be specified using the `:reponse` optional parameter. For example:
+
+```ruby
+Sequence.sequence_id 'ENSG00000228985', response: 'json'
+```
+returns
+```json
+{
+  "desc":"chromosome:GRCh37:14:22918105:22918117:1",
+  "id":"ENSG00000228985",
+  "seq":"ACTGGGGGATACG",
+  "molecule":"dna"
+}
+```
+
+
+The supported formats are listed [here](https://github.com/ALTree/bio-ensembl-rest/wiki/supported-formats).
+
+## Modules list
 
  * Comparative Genomics
  * Cross Reference
