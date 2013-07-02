@@ -54,16 +54,3 @@ returns
 
 
 A query with `response: ruby` return a suitable ruby object. The supported formats are listed [here](https://github.com/ALTree/bio-ensembl-rest/wiki/supported-formats).
-
-## Modules list
-
- * Comparative Genomics
- * Cross Reference
- * Features
- * Information
- * Lookup
- * Mapping
- * Ontologies
- * Taxonomy
- * [Sequence](https://github.com/ALTree/bio-ensembl-rest/wiki/Sequence)
- * Variation
