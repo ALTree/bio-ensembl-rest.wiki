@@ -16,6 +16,25 @@ puts Sequence.sequence_region 'Homo sapiens', 'X:1000000..1000025:1'
 # GAAACAGCTACTTGGAAGGCTGAAGC
 ```
 
+### Supported parameters
+
+The required parameters for each methods are listed in the modules documentation (see below); optional parameters has to be be passed as a ruby hash object filled `parameter => 'value'` couples. The keys name (string or symbol) must be spelled exactly as the paramtere name listed in the [official REST doc](http://beta.rest.ensembl.org/).
+
+Example:
+```ruby
+Sequence.sequence_region 'human', 'X:1000000..1000050:1',
+  format: 'json',
+  expand_3prime: 10,
+  expand_5prime: 10,
+  mask: 'soft'
+```
+but this is fine, too:
+```ruby
+opts = {'response' => 'json', 'expand_3prime' => 10, 'expand_5prime' => 10, 'mask' => 'soft'}
+Sequence.sequence_region 'human', 'X:1000000..1000050:1', opts
+```
+
+
 ### Supported return type
 
 The return type of the query can be specified using the `:reponse` optional parameter. For example:
