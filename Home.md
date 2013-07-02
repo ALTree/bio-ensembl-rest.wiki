@@ -18,7 +18,7 @@ puts Sequence.sequence_region 'Homo sapiens', 'X:1000000..1000025:1'
 
 ### Supported parameters
 
-The required parameters for each methods are listed in the modules documentation ([list](https://github.com/ALTree/bio-ensembl-rest/wiki/modules-and-methods-list)); optional parameters has to be be passed as a ruby hash object filled `parameter => 'value'` couples. The keys name (string or symbol) must be spelled exactly as the paramtere name listed in the [official REST doc](http://beta.rest.ensembl.org/).
+The required parameters for each methods are listed in the modules documentation ([list](https://github.com/ALTree/bio-ensembl-rest/wiki/modules-and-methods-list)); optional parameters has to be be passed as a ruby hash object filled with `parameter => 'value'` couples. The keys name (string or symbol) must be spelled exactly as the paramtere name listed in the [official REST doc](http://beta.rest.ensembl.org/).
 
 Example:
 ```ruby
