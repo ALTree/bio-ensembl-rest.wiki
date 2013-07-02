@@ -1,36 +1,55 @@
-### Sequence.sequence_id 
+### sequence_id(id, opts)
 
-Query for multiple types of Sequence by its Ensembl stable identifier.
+**Desc:** Query for multiple types of Sequence by its Ensembl stable identifier.
 
-Parameters (required in **bold**)
-  * **id** 
-  * format: [fasta|json|text|yaml|xml|ruby]
-  * type: [genomic|cds|cdna|protein]
-  * expand_up
-  * expand_down
-  * mask: [soft|hard]
-  * multiseq: [true|false]
+**Ensembl doc**: http://beta.rest.ensembl.org/documentation/info/sequence_id
 
-Examples:
+**ruby response returns**: Bio::Sequence object
+
+**Examples**:
 
 ```ruby
->> Sequence.sequence_id 'ENSG00000228985' # plain and simple query by ID
+=> Sequence.sequence_id 'ENSVPAG00000001567'
+
+ATGCGCACAGCTA..
 ```
 
 ```ruby
->> Sequence.sequence_id 'ENSG00000157764', 
-      format: 'fasta', # return format: fasta
-      multiseq: true, # allow for multiple sequences to be returned
-      type: 'protein' # the type of sequence to retrieve
+=> Sequence.sequence_id 'ENSVPAG00000001567', 
+     expand_5prime: 5 # expand upstream by 5 basepairs
+
+GACGCATGCGCACAGCTA...
 ```
 
 ```ruby
->> Sequence.sequence_id 'ENSE00001154485',
-      format: 'text',
-      type: 'genomic',
-      expand_up: 10  # Expand the sequence upstream by this many basepairs
+=> Sequence.sequence_id 'ENSVPAG00000001567', 
+     response: 'fasta' # return fasta string
+
+>ENSVPAG00000001567 genescaffold:vicPac1:GeneScaffold_2367:450:3007:-1
+ATGCGCACAGCTAACGTCTCGGTCGACTCTCCTCCCGGACAGAGACGCGGATTGGACCCG
+AGGGCAGGGAATGATGGGTAACGGGACCGGCGGCATCCCCCCCAGACGGACTAGTAGGGG...
 ```
 
-### Sequence.sequence_region
+```ruby
+=> seq = Sequence.sequence_id 'ENSVPAG00000001567', 
+        response: 'ruby' # ask for a ruby object
+=> seq.class
 
-...
+Bio::Sequence
+```
+
+### sequence_region(species, region, opts)
+
+**Desc:** Query for a region of genomic sequence based on its location.
+
+**Ensembl doc**: http://beta.rest.ensembl.org/documentation/info/sequence_region
+
+**ruby response returns**: Bio::Sequence object
+
+**Examples**:
+
+```ruby
+=> Sequence.sequence_region 'human', 'X:1000000..1000025:1'
+
+GAAACAGCTACTTGGAAGGCTGAAGC
+```
