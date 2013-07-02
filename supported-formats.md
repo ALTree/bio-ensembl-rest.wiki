@@ -27,3 +27,5 @@ They are represented internally as
       'yaml' => 'text/x-yaml'
     }
 ```
+
+Note that not every type is supported by every endpoints. For example, the `nh` type (Newick tree format) is used to represent trees. It's supported by the `genetree_id` endpoint, but obviously not supported by `sequence_id` or `info_ping`.
