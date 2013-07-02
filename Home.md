@@ -34,7 +34,7 @@ returns
 ```
 
 
-The supported formats are listed [here](https://github.com/ALTree/bio-ensembl-rest/wiki/supported-formats).
+A query with `response: ruby` return a suitable ruby object. The supported formats are listed [here](https://github.com/ALTree/bio-ensembl-rest/wiki/supported-formats).
 
 ## Modules list
 
