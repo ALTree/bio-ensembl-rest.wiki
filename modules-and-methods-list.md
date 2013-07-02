@@ -44,7 +44,7 @@
  * taxonomy_classification(id, opts)
  * taxonomy_id(id, opts)
 
-### Module Sequence
+### Module [Sequence](https://github.com/ALTree/bio-ensembl-rest/wiki/Sequence)
 * sequence_id(id, opts)
 * sequence_region(species, region, opts)
 
