@@ -1,3 +1,6 @@
+* sequence_id(id, opts)
+* sequence_region(species, region, opts)
+
 ### sequence_id(id, opts)
 
 **Desc:** Query for multiple types of Sequence by its Ensembl stable identifier.
