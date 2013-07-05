@@ -55,7 +55,7 @@ returns
 A query with `response: ruby` return a suitable ruby object. The supported formats are listed [here](https://github.com/ALTree/bio-ensembl-rest/wiki/supported-formats).
 
 ## Tests
-bio-ensembl-rest come with a suite of unit test. To run them:
+ensembl-rest come with a suite of unit test. To run them:
 
 clone the git repo:
 ```sh
