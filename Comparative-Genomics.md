@@ -16,7 +16,7 @@ ComparativeGenomics.genetree_id 'ENSGT00390000003602',   # Ensembl GeneTree ID
 ### genetree_member_id(id, opts)
 **Desc**: Retrieves the Gene Tree that contains the given stable identifier.
 
-**Ensembl doc**: beta.rest.ensembl.org/documentation/info/genetree_member_id
+**Ensembl doc**: http://beta.rest.ensembl.org/documentation/info/genetree_member_id
 
 **ruby response returns**: `Bio::PhyloXML::Parser` object
 
@@ -43,7 +43,7 @@ ComparativeGenomics.genetree_member_symbol 'human', 'BRCA2'  # species and gene 
 ### homology_id(id, opts)
 **Desc**: Retrieves homology information by ensembl gene id
 
-**Ensembl doc**: beta.rest.ensembl.org/documentation/info/homology_ensemblgene
+**Ensembl doc**: http://beta.rest.ensembl.org/documentation/info/homology_ensemblgene
 
 **ruby response returns**: array of dynamically created `Homology` objects. Use `bio_methods` on Homology object to retrieve a list the attributes accessors.
 
