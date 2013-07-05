@@ -11,6 +11,8 @@
 Features.feature_id 'ENSG00000157764', %w(gene transcript exon),  # id, and array of features to retrieve
 ```
 
+***
+
 ### feature_region(species, region, features, opts)
 
 **Desc**: Retrieves multiple types of features for a given region
