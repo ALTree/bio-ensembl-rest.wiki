@@ -1,4 +1,4 @@
-### Module Comparative Genomics
+### Module [Comparative Genomics](https://github.com/ALTree/ensembl-rest/wiki/Comparative-Genomics)
  * genetree_id(id, opts)
  * genetree_member_id(id, opts)
  * genetree_member_symbol(species, symbol, opts)
