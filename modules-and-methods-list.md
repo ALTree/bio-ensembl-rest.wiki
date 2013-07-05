@@ -14,7 +14,7 @@
  * feature_id(id, features, opts)
  * feature_region(species, region, features, opts)
 
-### Module Information
+### Module [Information](https://github.com/ALTree/ensembl-rest/wiki/Information)
  * assembly_info(species, opts)
  * assembly_info_region(species, region, opts)
  * info_comparas(opts)
