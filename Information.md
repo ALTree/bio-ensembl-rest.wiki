@@ -1,4 +1,3 @@
-
 ### assembly_info(species, opts)
 **Desc**: Returns information about the current available assemblies in this given species
 
@@ -10,6 +9,8 @@
 ```ruby
 Information.assembly_info 'homo_sapiens'
 ```
+
+***
 
 ### assembly_info_region(species, region, opts)
 **Desc**: Returns information about the given toplevel sequence region given to this endpoint
@@ -24,6 +25,8 @@ Information.assembly_info_region 'homo_sapiens', 'X',
   response: 'xml'
 ```
 
+***
+
 ### info_comparas(opts)
 **Desc**: Lists all available comparative genomics databases and their data release
 
@@ -35,6 +38,8 @@ Information.assembly_info_region 'homo_sapiens', 'X',
 ```ruby
 Information.info_comparas
 ```
+
+***
 
 ### info_data(opts)
 **Desc**: Shows the data releases available on this REST server
@@ -48,6 +53,8 @@ Information.info_comparas
 Information.info_data response: 'ruby'
 ```
 
+***
+
 ### info_ping(opts)
 **Desc**: Pings the first available DBAdaptor to see if the service is still active
 
@@ -60,6 +67,8 @@ Information.info_data response: 'ruby'
 Information.info_ping
 ```
 
+***
+
 ### info_rest(opts)
 **Desc**: Shows the current version of the REST API
 
@@ -71,6 +80,9 @@ Information.info_ping
 ```ruby
 Information.info_rest
 ```
+
+***
+
 ### info_software(opts)
 **Desc**: Shows the current version of the Ensembl API
 
@@ -82,6 +94,8 @@ Information.info_rest
 ```ruby
 info = Information.info_software
 ```
+
+***
 
 ### info_species(opts)
 **Desc**: Lists all available species, their aliases, available adaptor groups and data release
