@@ -4,7 +4,7 @@ A Ruby library for the RESTful Ensembl API.
 
 Each of the endpoint groups listed in the Ensembl REST [documentation](http://beta.rest.ensembl.org/) has its own ruby module with the same name (except for Ontologies and Taxonomy, wich is split in two modules).
 
-*A full list of modules and methods, with documentation, is [here](https://github.com/ALTree/bio-ensembl-rest/wiki/modules-and-methods-list)*
+**A full list of modules and methods, with documentation, is [here](https://github.com/ALTree/bio-ensembl-rest/wiki/modules-and-methods-list)**
 
 To make a request to an endpoint, use the appropriate method in the relative module. For example, to access the `sequence/region/:species/:region ` endpoint in the Sequence group, use the `sequence_region` method in the `Sequence` module:
 
