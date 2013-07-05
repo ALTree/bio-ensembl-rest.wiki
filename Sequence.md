@@ -1,41 +1,17 @@
 ### sequence_id(id, opts)
 
-**Desc:** Query for multiple types of Sequence by its Ensembl stable identifier.
+**Desc**: Query for multiple types of Sequence by its Ensembl stable identifier.
 
 **Ensembl doc**: http://beta.rest.ensembl.org/documentation/info/sequence_id
 
 **ruby response returns**: Bio::Sequence object
 
-**Examples**:
-
+**Example**:
 ```ruby
-=> Sequence.sequence_id 'ENSVPAG00000001567'
-
-ATGCGCACAGCTA..
-```
-
-```ruby
-=> Sequence.sequence_id 'ENSVPAG00000001567', 
-     expand_5prime: 5 # expand upstream by 5 basepairs
-
-GACGCATGCGCACAGCTA...
-```
-
-```ruby
-=> Sequence.sequence_id 'ENSVPAG00000001567', 
-     response: 'fasta' # return fasta string
-
->ENSVPAG00000001567 genescaffold:vicPac1:GeneScaffold_2367:450:3007:-1
-ATGCGCACAGCTAACGTCTCGGTCGACTCTCCTCCCGGACAGAGACGCGGATTGGACCCG
-AGGGCAGGGAATGATGGGTAACGGGACCGGCGGCATCCCCCCCAGACGGACTAGTAGGGG...
-```
-
-```ruby
-=> seq = Sequence.sequence_id 'ENSVPAG00000001567', 
-        response: 'ruby' # ask for a ruby object
-=> seq.class
-
-Bio::Sequence
+Sequence.sequence_id 'ENST00000288602', # the ensembl stable ID to retrieve sequence for
+  response: 'fasta',                    # ask for a fasta-formatted string
+  type: 'cdna',                         # type of sequence to retrieve
+  expand_3prime: 10                     # expand the sequence downstream by 10 basepairs 
 ```
 
 ### sequence_region(species, region, opts)
@@ -46,10 +22,8 @@ Bio::Sequence
 
 **ruby response returns**: Bio::Sequence object
 
-**Examples**:
-
+**Example**:
 ```ruby
-=> Sequence.sequence_region 'human', 'X:1000000..1000025:1'
-
-GAAACAGCTACTTGGAAGGCTGAAGC
+Sequence.sequence_region 'human', 'X:1000000..1000050:1',  # species, and region to retrieve
+  response: 'json'                                         # ask for a json response
 ```
