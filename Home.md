@@ -44,7 +44,6 @@ The return type of the query can be specified using the `:reponse` optional para
 ```ruby
 Sequence.sequence_id 'ENSG00000228985', response: 'json'
 ```
-returns
 ```json
 {
   "desc":"chromosome:GRCh37:14:22918105:22918117:1",
@@ -57,7 +56,6 @@ and
 ```ruby
 Sequence.sequence_id 'ENSG00000228985', response: 'xml'
 ```
-returns
 ```xml
 <opt>
   <data id="ENSG00000228985" desc="chromosome:GRCh37:14:22918105:22918117:1" molecule="dna" seq="ACTGGGGGATACG" />
