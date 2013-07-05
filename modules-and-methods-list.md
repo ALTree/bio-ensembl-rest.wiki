@@ -40,7 +40,7 @@
  * ontology_id(id, opts) 
  * ontology_name(name, opts)
 
-### Module Taxonomy
+### Module [Taxonomy](https://github.com/ALTree/ensembl-rest/wiki/Taxonomy)
  * taxonomy_classification(id, opts)
  * taxonomy_id(id, opts)
 
@@ -48,6 +48,6 @@
 * sequence_id(id, opts)
 * sequence_region(species, region, opts)
 
-### Module Variation
+### Module [Variation](https://github.com/ALTree/ensembl-rest/wiki/Variation)
  * vep_region(id, species)
  * vep_id(allele, region, species)
