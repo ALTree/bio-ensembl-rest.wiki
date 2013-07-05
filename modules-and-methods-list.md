@@ -5,7 +5,7 @@
  * homology_id(id, opts)
  * homology_symbol(species, symbol, opts)
 
-### Module Cross Reference
+### Module [Cross Reference](https://github.com/ALTree/ensembl-rest/wiki/Cross-Reference)
  * xrefs_id(id, opts)
  * xrefs_name(species, name, opts)
  * xrefs_symbol(species, symbol, opts)
