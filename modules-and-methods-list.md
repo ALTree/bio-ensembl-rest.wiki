@@ -27,7 +27,7 @@
 ### Module [Lookup](https://github.com/ALTree/ensembl-rest/wiki/Lookup)
  * lookup_id(id, opts)
 
-### Module Mapping
+### Module [Mapping](https://github.com/ALTree/ensembl-rest/wiki/Mapping)
  * map(asm_one, asm_two, species, region, opts)
  * map_from_cdna(id, region, opts)
  * map_from_cds(id, region, opts)
