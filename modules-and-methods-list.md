@@ -10,7 +10,7 @@
  * xrefs_name(species, name, opts)
  * xrefs_symbol(species, symbol, opts)
 
-### Module Features
+### Module [Features](https://github.com/ALTree/ensembl-rest/wiki/Features)
  * feature_id(id, features, opts)
  * feature_region(species, region, features, opts)
 
