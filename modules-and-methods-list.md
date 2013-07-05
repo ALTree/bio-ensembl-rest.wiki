@@ -33,7 +33,7 @@
  * map_from_cds(id, region, opts)
  * map_from_translation(id, region, opts)
 
-### Module Ontologies
+### Module [Ontologies](https://github.com/ALTree/ensembl-rest/wiki/Ontologies)
  * ontology_ancestors(id, opts) 
  * ontology_ancestors_chart(id, opts)
  * ontology_descendents(id, opts) 
