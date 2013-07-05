@@ -7,7 +7,7 @@ Each of the endpoint groups listed in the Ensembl REST [documentation](http://be
 To make a request to an endpoint, use the appropriate method in the relative module; a full list of modules and methods is [here](https://github.com/ALTree/bio-ensembl-rest/wiki/modules-and-methods-list). For example, to access the `sequence/region/:species/:region ` endpoint in the Sequence group, use the `sequence_region` method in the `Sequence` module:
 
 ```ruby
-require 'bio-ensembl-rest'
+require 'ensembl-rest'
 include EnsemblRest
 
 EnsemblRest.connect_db # connect to database
