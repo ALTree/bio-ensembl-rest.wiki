@@ -13,6 +13,8 @@ Mapping.map 'NCBI36', 'GRCh37', 'human', 'X:1000000..1000100:1'
 # retrieve mapping for region X:1000000..1000100:1
 ```
 
+***
+
 ### map_from_cdna(id, region, opts)
 **Desc**: Convert from CDNA coordinates to genomic coordinates.
 
@@ -22,8 +24,13 @@ Mapping.map 'NCBI36', 'GRCh37', 'human', 'X:1000000..1000100:1'
 
 **Example**:
 ```ruby
-
+Mapping.map_from_cdna 'ENST00000288602', '100..300' 
+# from CDNA coordinates to genomic,
+# for entity with ID ENST00000288602,
+# region 100..300
 ```
+
+***
 
 ### map_from_cds(id, region, opts)
 **Desc**: Convert from CDS coordinates to genomic coordinates.
@@ -34,8 +41,13 @@ Mapping.map 'NCBI36', 'GRCh37', 'human', 'X:1000000..1000100:1'
 
 **Example**:
 ```ruby
-
+Mapping.map_from_cds 'ENST00000288602', '1..1000'
+# from CDNA coordinates to genomic,
+# for entity with ID ENST00000288602,
+# region 1..1000
 ```
+
+***
 
 ### map_from_translation(id, region, opts)
 **Desc**:  Convert from protein (translation) coordinates to genomic coordinates.
@@ -46,6 +58,9 @@ Mapping.map 'NCBI36', 'GRCh37', 'human', 'X:1000000..1000100:1'
 
 **Example**:
 ```ruby
-
+Mapping.map_from_translation 'ENSP00000288602', '100..300'
+# from protein coordinates to genomic,
+# for entity with ID ENSP00000288602,
+# region 100..300
 ```
 
