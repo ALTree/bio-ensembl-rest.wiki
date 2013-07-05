@@ -37,5 +37,6 @@ CrossReference.xrefs_id 'human', 'BRCA2'         # species and symbol
 
 **Example**:
 ```ruby
-CrossReference.xrefs_symbol 'human', 'BRCA2'
+CrossReference.xrefs_symbol 'human', 'BRCA2',      # species and symbol
+  object: 'transcript'                             # restrict searches to transcript objects
 ```
