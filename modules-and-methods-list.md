@@ -24,7 +24,7 @@
  * info_software(opts)
  * info_species(opts)
 
-### Module Lookup
+### Module [Lookup](https://github.com/ALTree/ensembl-rest/wiki/Lookup)
  * lookup_id(id, opts)
 
 ### Module Mapping
