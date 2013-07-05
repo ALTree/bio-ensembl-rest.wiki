@@ -11,6 +11,8 @@ ComparativeGenomics.genetree_id 'ENSGT00390000003602',   # Ensembl GeneTree ID
   aligned: true                                          # ask for aligned sequences
 ```
 
+***
+
 ### genetree_member_id(id, opts)
 **Desc**: Retrieves the Gene Tree that contains the given stable identifier.
 
@@ -22,6 +24,7 @@ ComparativeGenomics.genetree_id 'ENSGT00390000003602',   # Ensembl GeneTree ID
 ```ruby
 ComparativeGenomics.genetree_member_id 'ENSG00000157764'   # Ensembl Gene ID
 ```
+***
 
 ### genetree_member_symbol(species, symbol, opts)
 **Desc**: Retrieves a Gene Tree containing the Gene identified by the given symbol.
@@ -35,6 +38,8 @@ ComparativeGenomics.genetree_member_id 'ENSG00000157764'   # Ensembl Gene ID
 ComparativeGenomics.genetree_member_symbol 'human', 'BRCA2'  # species and gene symbol
 ```
 
+***
+
 ### homology_id(id, opts)
 **Desc**: Retrieves homology information by ensembl gene id
 
@@ -46,6 +51,8 @@ ComparativeGenomics.genetree_member_symbol 'human', 'BRCA2'  # species and gene 
 ```ruby
 
 ```
+
+***
 
 ### homology_symbol(species, symbol, opts)
 **Desc**:
