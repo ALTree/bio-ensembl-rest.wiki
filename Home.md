@@ -25,7 +25,7 @@ Required parameters for each methods are listed in the modules documentation; op
 Example:
 ```ruby
 Sequence.sequence_region 'human', 'X:1000000..1000050:1',
-  format: 'json',
+  response: 'json',
   expand_3prime: 10,
   expand_5prime: 10,
   mask: 'soft'
