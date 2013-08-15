@@ -92,7 +92,7 @@ Information.info_rest
 
 **Example**:
 ```ruby
-info = Information.info_software
+Information.info_software
 ```
 
 ***
