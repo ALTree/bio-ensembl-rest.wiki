@@ -69,7 +69,7 @@ ensembl-rest come with a suite of unit test. To run them:
 
 clone the git repo:
 ```sh
-git://github.com/ALTree/ensembl-rest
+git://github.com/ALTree/bio-ensembl-rest
 ```
 and run `rake` from the main folder (the default job is set as `:test`)
 ```sh
