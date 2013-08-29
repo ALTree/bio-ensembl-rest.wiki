@@ -7,7 +7,7 @@
 
 **Example**:
 ```ruby
-Taxonomy.taxonomy_id 'Homo sapiens'
+Taxonomy.taxonomy_classification 'Vicugna Pacos'
 ```
 
 ***
@@ -21,5 +21,5 @@ Taxonomy.taxonomy_id 'Homo sapiens'
 
 **Example**:
 ```ruby
-Taxonomy.taxonomy_classification 'Vicugna Pacos'
+Taxonomy.taxonomy_id 'Homo sapiens'
 ```
