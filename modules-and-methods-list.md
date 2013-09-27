@@ -14,7 +14,7 @@
 
 ### Module [Features](https://github.com/ALTree/ensembl-rest/wiki/Features)
  * feature_id(id, features, opts)
- * feature_region(species, region, features, opts)
+ * feature_translation(id, opts)
  * feature_region(species, region, features, opts)
 
 ### Module [Information](https://github.com/ALTree/ensembl-rest/wiki/Information)
