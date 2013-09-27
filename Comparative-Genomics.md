@@ -1,3 +1,21 @@
+### alignment_block(species, region, opts)
+**Desc**: Retrieves genomic alignments as separate blocks based on its location
+
+**Ensembl doc**: http://beta.rest.ensembl.org/documentation/info/genomic_alignment_block_region
+
+**ruby response returns**:  `hash` object
+
+***
+
+### alignment_slice(species, region, opts)
+**Desc**: Retrieves genomic alignments as a single slice based on its location
+
+**Ensembl doc**: http://beta.rest.ensembl.org/documentation/info/genomic_alignment_slice_region
+
+**ruby response returns**:  `hash` object
+
+***
+
 ### genetree_id(id, opts)
 **Desc**: Retrieves Gene Tree dumps for a given Gene Tree stable identifier.
 
