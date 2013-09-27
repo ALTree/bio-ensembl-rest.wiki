@@ -27,6 +27,42 @@ Information.assembly_info_region 'homo_sapiens', 'X',
 
 ***
 
+### info_analysis(species, opts)
+**Desc**: Lists the available analyses by logic name and the database type those logic names are found in.
+
+**Ensembl doc**: http://beta.rest.ensembl.org/documentation/info/analysis
+
+**ruby response returns**: ruby `hash` filled with data
+
+***
+
+### info_biotypes(species, opts)
+**Desc**: Lists all available biotypes for the given species.
+
+**Ensembl doc**: http://beta.rest.ensembl.org/documentation/info/biotypes
+
+**ruby response returns**: ruby `hash` filled with data
+
+***
+
+### info_compara_methods(opts)
+**Desc**: Returns the method types available for this compara database.
+
+**Ensembl doc**: http://beta.rest.ensembl.org/documentation/info/compara_methods
+
+**ruby response returns**: ruby `hash` filled with data
+
+***
+
+### info_compara_species_sets_method(method, opts)
+**Desc**: Returns the all the species sets linked to this method.
+
+**Ensembl doc**: http://beta.rest.ensembl.org/documentation/info/compara_species_sets
+
+**ruby response returns**: ruby `hash` filled with data
+
+***
+
 ### info_comparas(opts)
 **Desc**: Lists all available comparative genomics databases and their data release
 
