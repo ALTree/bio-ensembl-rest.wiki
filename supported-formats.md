@@ -14,19 +14,19 @@
 They are represented internally as
 
 ```ruby
-    supported_formats = {
-      'text' => 'text/plain',
-      'fasta' => 'text/x-fasta',
-      'gff3' => 'ext/x-gff3',
-      'json' => 'application/json',
-      'msgpack' => 'application/x-msgpack',
-      'nh' => 'text/x-nh',
-      'seqxml' => 'text/x-seqxml+xml', 
-      'sereal' => 'application/x-sereal',
-      'phyloxml' => 'text/x-phyloxml+xml',
-      'xml' => 'text/xml',
-      'yaml' => 'text/x-yaml'
-    }
+supported_formats = {
+  'text' => 'text/plain',
+  'fasta' => 'text/x-fasta',
+  'gff3' => 'text/x-gff3',
+  'json' => 'application/json',
+  'msgpack' => 'application/x-msgpack',
+  'nh' => 'text/x-nh',
+  'seqxml' => 'text/x-seqxml+xml', 
+  'sereal' => 'application/x-sereal',
+  'phyloxml' => 'text/x-phyloxml+xml',
+  'xml' => 'text/xml',
+  'yaml' => 'text/x-yaml'
+}
 ```
 
 `ruby` is a meta-type, it returns a suitable ruby object. For example, for the Sequence module `format: ruby` prompt the return of a Bio::Sequence object from the 'bio' gem (BioRuby library).
