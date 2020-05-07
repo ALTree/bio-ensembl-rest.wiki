@@ -9,7 +9,7 @@ json | application/json|
 msgpack | application/x-msgpack|
 nh | text/x-nh|
 seqxml | text/x-seqxml+xml| 
-sereal | application/x-sereal|
+sereal | application/x-sereal|[Serialization format](https://github.com/Sereal/Sereal)
 phyloxml | text/x-phyloxml+xml|
 xml | text/xml|
 yaml | text/x-yaml
